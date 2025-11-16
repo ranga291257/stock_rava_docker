@@ -1,0 +1,62 @@
+# Git files
+.git
+.gitignore
+.gitattributes
+
+# Documentation
+README.md
+*.md
+
+# Logs and runtime files
+*.log
+*.pid
+*.pyc
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+fintech_env/
+.venv/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docker files (don't include in image)
+docker-compose.yml
+Dockerfile
+.dockerignore
+
+# Service files (Linux-specific)
+*.service
+*.sh
+
+# Desktop files
+*.desktop
+
+# Images (not needed in container)
+*.png
+*.jpg
+*.ico
+*.svg
+
+# Test files
+test_*.sh
+*_test.py
+
+# Temporary files
+*.tmp
+*.bak
+*.cache
+
